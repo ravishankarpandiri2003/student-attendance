@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartClass Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🎓 SmartClass Dashboard</h1>
+        <p>Student Attendance Management System</p>
+    </header>
+
+    <!-- Dashboard Cards -->
+    <section class="dashboard">
+
+        <div class="card total">
+            <h2>Total Students</h2>
+            <h1 id="total-count">4</h1>
+        </div>
+
+        <div class="card present">
+            <h2>Present Students</h2>
+            <h1 id="present-count">0</h1>
+        </div>
+
+        <div class="card absent">
+            <h2>Absent Students</h2>
+            <h1 id="absent-count">0</h1>
+        </div>
+
+    </section>
+
+    <!-- Main Content -->
+    <section class="main-container">
+
+        <!-- Student List -->
+        <div class="panel">
+
+            <h2 class="section-title">👨‍🎓 Student List</h2>
+
+            <div class="student-list">
+                <div class="student">Ravi</div>
+                <div class="student">Raju</div>
+                <div class="student">Ramesh</div>
+                <div class="student">Ajay</div>
+            </div>
+
+        </div>
+
+        <!-- Attendance Section -->
+        <div class="panel">
+
+            <h2 class="section-title">📋 Attendance</h2>
+
+            <!-- Student 1 -->
+            <div class="attendance-row">
+                <span>Ravi</span>
+
+                <span id="status1" class="status">
+                    Not Marked
+                </span>
+
+                <div>
+                    <button class="present-btn"
+                        onclick="markPresent('status1')">
+                        Present
+                    </button>
+
+                    <button class="absent-btn"
+                        onclick="markAbsent('status1')">
+                        Absent
+                    </button>
+                </div>
+            </div>
+
+            <!-- Student 2 -->
+            <div class="attendance-row">
+                <span>Raju</span>
+
+                <span id="status2" class="status">
+                    Not Marked
+                </span>
+
+                <div>
+                    <button class="present-btn"
+                        onclick="markPresent('status2')">
+                        Present
+                    </button>
+
+                    <button class="absent-btn"
+                        onclick="markAbsent('status2')">
+                        Absent
+                    </button>
+                </div>
+            </div>
+
+            <!-- Student 3 -->
+            <div class="attendance-row">
+                <span>Ramesh</span>
+
+                <span id="status3" class="status">
+                    Not Marked
+                </span>
+
+                <div>
+                    <button class="present-btn"
+                        onclick="markPresent('status3')">
+                        Present
+                    </button>
+
+                    <button class="absent-btn"
+                        onclick="markAbsent('status3')">
+                        Absent
+                    </button>
+                </div>
+            </div>
+
+            <!-- Student 4 -->
+            <div class="attendance-row">
+                <span>Ajay</span>
+
+                <span id="status4" class="status">
+                    Not Marked
+                </span>
+
+                <div>
+                    <button class="present-btn"
+                        onclick="markPresent('status4')">
+                        Present
+                    </button>
+
+                    <button class="absent-btn"
+                        onclick="markAbsent('status4')">
+                        Absent
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

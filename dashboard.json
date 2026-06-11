@@ -1,0 +1,49 @@
+[
+    {
+        "id": 1,
+        "name": "Ravi",
+        "attendance": "Present"
+    },
+
+    {
+        "id": 2,
+        "name": "Raju",
+        "attendance": "Absent"
+    },
+
+    {
+        "id": 3,
+        "name": "Ramesh",
+        "attendance": "Present"
+    },
+
+    {
+        "id": 4,
+        "name": "Ajay",
+        "attendance": "Absent"
+    }
+    {
+        "id": 1,
+        "name": "Ravi",
+        "attendance": "Present"
+    },
+
+    {
+        "id": 2,
+        "name": "Raju",
+        "attendance": "Absent"
+    },
+
+    {
+        "id": 3,
+        "name": "Ramesh",
+        "attendance": "Present"
+    },
+
+    {
+        "id": 4,
+        "name": "Ajay",
+        "attendance": "Absent"
+    }
+]
+]

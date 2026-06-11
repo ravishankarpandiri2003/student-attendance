@@ -1,0 +1,311 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* MAIN TITLE */
+
+        h1{
+            width:100%;
+            text-align:center;
+            padding:20px;
+            background-color:#4CAF50;
+            color:white;
+        }
+
+        /* TOP DASHBOARD */
+
+        .dashboard{
+            padding:30px;
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .inner{
+            height:120px;
+            width:250px;
+            background:white;
+            border:1px solid #000;
+            border-radius:10px;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .inner h2{
+            text-align:center;
+        }
+
+        /* MAIN STUDENT SECTION */
+
+        .stud_main{
+            width:95%;
+            margin:auto;
+
+            display:flex;
+            justify-content:space-between;
+            gap:20px;
+        }
+
+        /* LEFT + RIGHT BOX */
+
+        .stud_details{
+            flex:1;
+            height:500px;
+            background:white;
+            border-radius:10px;
+            padding:20px;
+
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        /* TITLE */
+
+        .section-title{
+            text-align:center;
+            margin-bottom:30px;
+            color:#333;
+        }
+
+        /* STUDENT BOXES */
+
+        .student-list{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .stud_names{
+            width:120px;
+            height:120px;
+            background:#4CAF50;
+            color:white;
+            border-radius:10px;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            display-wrap:wrap;
+
+            font-size:20px;
+            font-weight:bold;
+        }
+        .options{
+            font-size:18px;
+            color:#333;
+            display:flex;
+            text-align:end;
+        }
+        .attend{
+            display:flex;
+            padding:10px;
+        }
+        .present-btn{
+            background:#4CAF50;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        .absent-btn{
+    background-color:red;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #1e293b;
+    font-size: 2.5rem;
+}
+
+header p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+/* Dashboard Cards */
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.total {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.present {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.absent {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.card h1 {
+    margin-top: 10px;
+    font-size: 2rem;
+}
+
+/* Main Layout */
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+}
+
+.panel {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.section-title {
+    margin-bottom: 20px;
+    color: #1e293b;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+/* Student List */
+
+.student-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.student {
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    font-weight: 600;
+}
+
+/* Attendance */
+
+.attendance-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.status {
+    font-weight: bold;
+    color: #475569;
+}
+
+/* Buttons */
+
+.present-btn,
+.absent-btn {
+    border: none;
+    padding: 10px 15px;
+    margin-left: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.present-btn {
+    background: #10b981;
+}
+
+.present-btn:hover {
+    background: #059669;
+}
+
+.absent-btn {
+    background: #ef4444;
+}
+
+.absent-btn:hover {
+    background: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .attendance-row {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
